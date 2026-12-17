@@ -1,6 +1,6 @@
 # SD-UIE: A Lightweight Style-Decoupled Colour Operator for Real-Time Underwater Image Enhancement
 
-**A 22K-parameter network that predicts sixty numbers per image and runs on 1080p video at 98 FPS.**
+**A 22K-parameter network that predicts sixty numbers per image.**
 
 <p align="center"><img src="assets/method.png" width="100%"></p>
 
