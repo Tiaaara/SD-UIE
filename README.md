@@ -107,33 +107,3 @@ The loss trains the operator with both the reference style code and the predicte
 `L = ℓ(P(x, s*), y) + ℓ(P(x, ŝ), y) + ‖ŝ − s*‖₁`, where `ℓ = L1 + 0.2 (1 − SSIM)`.
 
 At test time only the predicted style code ŝ is used; the reference is never seen.
-
-## Repository layout
-
-```
-sd_uie/model.py     SD-UIE network (encoder, style head, colour operator)
-sd_uie/fast.py      uint8 / lookup-table deployment implementation
-sd_uie/data.py      UIEB loading and the group five-fold split
-sd_uie/metrics.py   PSNR, SSIM, CIEDE2000, LPIPS as used in the paper
-enhance.py          enhance images, folders or videos
-evaluate.py         reproduce the UIEB results with the released weights
-train.py            training
-weights/            five fold models
-data/               group five-fold split of UIEB
-results/            result tables of the paper, per-image SD-UIE results
-```
-
-## Citation
-
-```bibtex
-@article{sduie2026,
-  title   = {SD-UIE: A Lightweight Style-Decoupled Colour Operator for Real-Time Underwater Image Enhancement},
-  journal = {International Journal of Intelligent Engineering and Systems},
-  year    = {2026},
-  note    = {under review}
-}
-```
-
-## License
-
-The code is released under the MIT License. UIEB, LSUI and DUO are subject to their own licenses and are not redistributed here.
