@@ -1,0 +1,7 @@
+Variant,Params,UIEB_PSNR,UIEB_delta,LSUI_PSNR,LSUI_delta
+Full SD-UIE,22.1K,24.05,-,22.18,-
+w/o style conditioning,16.5K,23.97,-0.08,22.02,-0.16
+w/o reference-style-code term,~22K,24.01,-0.04,22.09,-0.09
+w/o CCC,~22K,22.09,-1.96,20.68,-1.50
+w/o CEC,~22K,23.95,-0.10,22.04,-0.14
+"w/o style cond., 11× wider",175K,24.07,+0.02,22.05,-0.13
